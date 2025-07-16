@@ -4,24 +4,6 @@
 除此之外，我们还会在此记录一些项目中的设计经验和技巧，以便于团队成员更好地理解项目的设计规范。
 请按需阅读本文档，以便更好地理解我们的工作流程。
 
-## 目录
-
-- [Whiteverse 团队工作流](#whiteverse-团队工作流)
-  - [目录](#目录)
-  - [工作原则](#工作原则)
-  - [**基础技术栈**](#基础技术栈)
-    - [**GIT \& Github Desktop**](#git--github-desktop)
-      - [**Git, Github, Github Desktop, Gitlab, SVN 的区别**](#git-github-github-desktop-gitlab-svn-的区别)
-    - [**Markdown**](#markdown)
-    - [**Visual Studio Code**](#visual-studio-code)
-    - [**CSV, YAML, JSON, Excel**](#csv-yaml-json-excel)
-    - [**使用 AI 工具**](#使用-ai-工具)
-    - [**Teambition**](#teambition)
-    - [**企业微信**](#企业微信)
-    - [**阅读文档**](#阅读文档)
-    - [**英语能力**](#英语能力)
-  - [**专业技术栈**](#专业技术栈)
-
 ## 工作原则
 
 1. **工作留痕**：对自己的工作内容留有记录；
